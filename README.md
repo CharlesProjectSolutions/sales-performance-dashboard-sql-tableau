@@ -83,7 +83,7 @@ The final `SELECT` joins these together, using `SUM() OVER (PARTITION BY Custome
 <details>
 <summary><strong>View full SQL query</strong> (click to expand)</summary>
 
-```sql
+```
 -- =============================================
 -- Custom SQL Query for Tableau Dashboard
 -- TOP SALES DASHBOARD - Northwind Database
